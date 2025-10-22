@@ -1,0 +1,14 @@
+ANCHO = 960
+ALTO = 640
+FPS = 60
+TILE_SIZE = 64
+
+# Colores
+BLANCO = (255, 255, 255)
+NEGRO = (0, 0, 0)
+VERDE = (0, 255, 0)
+ROJO = (255, 0, 0)
+GRIS = (120, 120, 120)
+AZUL = (0, 100, 255)
+VERDE_OSCURO = (0, 180, 0)
+AMARILLO = (255, 255, 0)
